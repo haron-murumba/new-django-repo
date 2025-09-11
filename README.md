@@ -4,7 +4,7 @@ A simple Django project to get back up to speed with Django fundamentals.
 
 🚀 Getting Started
 1. Clone the repository
-git clone https://github.com/yourusername/your-django-repo.git
+git clone https://github.com/haron-murumba/your-django-repo.git
 cd your-django-repo
 
 2. Create and activate a virtual environment
