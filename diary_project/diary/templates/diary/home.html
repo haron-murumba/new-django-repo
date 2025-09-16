@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>My Diary </title>
+</head>
+<body><h1>My Diary</h1>
+    {% for entry in entries %}
+    <div style="margin-bottom: 20px;">
+	    <h2>{{ entry.title }}</h2>
+	    <small>{{ entry.created_at }}</small>
+	    <p>{{ entry.content }}</p>
+    </div>
+   {% endfor %}
+</body>
+</html>
